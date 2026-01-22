@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  #nome scelto da noi per il servizio
+  primo-progetto-esempio:
+    build:
+      context: ./primoEsempio
+      dockerfile: Dockerfile
+    container_name: primo-progetto-esempio
+    ports:
+      - 80:8080
+      - 8081:8081
+    restart: unless-stopped
